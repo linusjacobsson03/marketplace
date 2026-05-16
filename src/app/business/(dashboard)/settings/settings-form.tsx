@@ -127,19 +127,23 @@ export function SettingsForm({ merchant }: { merchant: Merchant }) {
           </p>
           <div className="space-y-2">
             <Label htmlFor="sender_name">Företag / avsändarnamn</Label>
+            {/* eslint-disable-next-line @typescript-eslint/no-explicit-any */}
             <Input id="sender_name" name="sender_name" defaultValue={(merchant as any).sender_name ?? ""} placeholder="Butik AB" />
           </div>
           <div className="space-y-2">
             <Label htmlFor="sender_street">Gatuadress</Label>
+            {/* eslint-disable-next-line @typescript-eslint/no-explicit-any */}
             <Input id="sender_street" name="sender_street" defaultValue={(merchant as any).sender_street ?? ""} placeholder="Storgatan 1" />
           </div>
           <div className="grid gap-3 md:grid-cols-2">
             <div className="space-y-2">
               <Label htmlFor="sender_postal_code">Postnummer</Label>
+              {/* eslint-disable-next-line @typescript-eslint/no-explicit-any */}
               <Input id="sender_postal_code" name="sender_postal_code" defaultValue={(merchant as any).sender_postal_code ?? ""} placeholder="123 45" />
             </div>
             <div className="space-y-2">
               <Label htmlFor="sender_city">Stad</Label>
+              {/* eslint-disable-next-line @typescript-eslint/no-explicit-any */}
               <Input id="sender_city" name="sender_city" defaultValue={(merchant as any).sender_city ?? ""} placeholder="Stockholm" />
             </div>
           </div>
@@ -148,6 +152,7 @@ export function SettingsForm({ merchant }: { merchant: Merchant }) {
             <select
               id="sender_country"
               name="sender_country"
+              // eslint-disable-next-line @typescript-eslint/no-explicit-any
               defaultValue={(merchant as any).sender_country ?? "SE"}
               className="flex h-9 w-full rounded-md border border-input bg-background px-3 py-1 text-sm shadow-sm"
             >

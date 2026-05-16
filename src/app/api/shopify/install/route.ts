@@ -5,7 +5,7 @@ export async function GET(request: NextRequest) {
   const { searchParams } = request.nextUrl;
   const shop = searchParams.get("shop") ?? "";
   const hmac = searchParams.get("hmac") ?? "";
-  const timestamp = searchParams.get("timestamp") ?? "";
+  const _timestamp = searchParams.get("timestamp") ?? "";
 
   // Validate shop format
   if (!/^[a-zA-Z0-9-]+\.myshopify\.com$/.test(shop)) {

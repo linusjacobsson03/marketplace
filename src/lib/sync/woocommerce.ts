@@ -1,5 +1,4 @@
 import { createAdminClient } from "@/lib/supabase/server";
-import { slugify } from "@/lib/utils";
 import { normalizeWooProduct, type WooProduct, type WooVariation } from "./normalize";
 
 function wooHeaders(encodedCreds: string) {
@@ -65,7 +64,7 @@ export async function syncWooProducts(integrationId: string): Promise<SyncResult
   await admin.from("merchant_integrations").update({ status: "syncing" }).eq("id", integrationId);
 
   let created = 0;
-  let updated = 0;
+  const updated = 0;
   const errors: string[] = [];
 
   try {

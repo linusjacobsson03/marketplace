@@ -293,7 +293,7 @@ function toGrams(value: string, unit: string): number | null {
 function resolveShopifyVariantOption(
   row: Record<string, string>,
   targetNames: string[],
-  otherOptionValue?: string,
+  _otherOptionValue?: string,
 ): string | null {
   for (let i = 1; i <= 3; i++) {
     const name = (row[`option${i}name`] ?? "").toLowerCase();

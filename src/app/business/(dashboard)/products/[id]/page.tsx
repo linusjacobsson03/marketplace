@@ -60,9 +60,13 @@ export default async function EditProductPage({ params }: { params: Promise<{ id
           category_id: product.category_id ?? null,
           category_ids: (productCats ?? []).map((r) => r.category_id),
           base_price: product.base_price,
+          // eslint-disable-next-line @typescript-eslint/no-explicit-any
           compare_at_price: (product as any).compare_at_price ?? null,
+          // eslint-disable-next-line @typescript-eslint/no-explicit-any
           cost_per_item: (product as any).cost_per_item ?? null,
+          // eslint-disable-next-line @typescript-eslint/no-explicit-any
           tags: (product as any).tags ?? [],
+          // eslint-disable-next-line @typescript-eslint/no-explicit-any
           product_type: (product as any).product_type ?? null,
           status: product.status as "draft" | "active" | "archived" | "pending_review",
           variants: (product.product_variants ?? []).map((v) => ({
@@ -72,6 +76,7 @@ export default async function EditProductPage({ params }: { params: Promise<{ id
             price: v.price ?? 0,
             stock_qty: v.stock_qty ?? 0,
             sku: v.sku,
+            // eslint-disable-next-line @typescript-eslint/no-explicit-any
             barcode: (v as any).barcode ?? "",
           })),
           images: (product.product_images ?? [])
@@ -80,14 +85,23 @@ export default async function EditProductPage({ params }: { params: Promise<{ id
           seo_title: product.seo_title,
           seo_description: product.seo_description,
           og_image_url: product.og_image_url,
+          // eslint-disable-next-line @typescript-eslint/no-explicit-any
           weight_grams: (product as any).weight_grams ?? null,
+          // eslint-disable-next-line @typescript-eslint/no-explicit-any
           country_of_origin: (product as any).country_of_origin ?? null,
+          // eslint-disable-next-line @typescript-eslint/no-explicit-any
           requires_shipping: (product as any).requires_shipping ?? true,
+          // eslint-disable-next-line @typescript-eslint/no-explicit-any
           hs_code: (product as any).hs_code ?? null,
+          // eslint-disable-next-line @typescript-eslint/no-explicit-any
           package_length_cm: (product as any).package_length_cm ?? null,
+          // eslint-disable-next-line @typescript-eslint/no-explicit-any
           package_width_cm: (product as any).package_width_cm ?? null,
+          // eslint-disable-next-line @typescript-eslint/no-explicit-any
           package_height_cm: (product as any).package_height_cm ?? null,
+          // eslint-disable-next-line @typescript-eslint/no-explicit-any
           tax_included: (product as any).tax_included ?? false,
+          // eslint-disable-next-line @typescript-eslint/no-explicit-any
           tax_category: (product as any).tax_category ?? null,
         }}
       />

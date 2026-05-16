@@ -58,8 +58,6 @@ export default async function IntegrationsPage() {
   const shopifyInt = (integrations ?? []).find((i: Integration) => i.platform === "shopify") as Integration | undefined;
   const wooInt = (integrations ?? []).find((i: Integration) => i.platform === "woocommerce") as Integration | undefined;
 
-  const connectedParam = typeof globalThis !== "undefined" ? undefined : undefined; // used by client
-
   return (
     <div className="mx-auto max-w-2xl space-y-8">
       <div>

@@ -105,7 +105,7 @@ export function normalizeShopifyProduct(p: ShopifyProduct): NormalizedProduct {
   const sizeOptionIdx = p.options.findIndex((o) => resolveOption(o.name, sizeKeywords));
   const colorOptionIdx = p.options.findIndex((o) => resolveOption(o.name, colorKeywords));
 
-  const variants: NormalizedVariant[] = p.variants.map((v, idx) => {
+  const variants: NormalizedVariant[] = p.variants.map((v) => {
     const optionValues = [v.option1, v.option2, v.option3];
     const size = sizeOptionIdx >= 0 ? (optionValues[sizeOptionIdx] ?? null) : (optionValues[0] ?? null);
     const color = colorOptionIdx >= 0 ? (optionValues[colorOptionIdx] ?? null) : (optionValues[1] ?? null);

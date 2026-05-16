@@ -75,7 +75,7 @@ export async function syncShopifyProducts(integrationId: string): Promise<SyncRe
   await admin.from("merchant_integrations").update({ status: "syncing" }).eq("id", integrationId);
 
   let created = 0;
-  let updated = 0;
+  const updated = 0;
   const errors: string[] = [];
 
   try {
